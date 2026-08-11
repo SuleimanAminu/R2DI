@@ -77,7 +77,8 @@ Citation details will be updated following publication.
 
 A versioned release of the analysis will be permanently archived in **Zenodo**.
 
-**Zenodo DOI:** To be added.
+**Archived release:** R²DI v1.0.0  
+**Zenodo DOI:** [10.5281/zenodo.21890252](https://doi.org/10.5281/zenodo.21890252)
 
 ## License
 
