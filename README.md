@@ -69,9 +69,6 @@ The analyses use genome-resolved metagenomic representations derived from the pr
 Raw sequencing data are not redistributed through this repository. The original metagenomic datasets are publicly available through their respective repositories, as described in the associated manuscript and previous GRUMB publications.
 
 ## Citation
-
-If you use R²DI or the accompanying analysis workflow, please cite:
-
 > Aminu S, et al. **R²DI: a representation-independent architecture for predictive ecological transition modelling in microbiomes.** *Bioinformatics*. [Year]. [DOI]
 
 Citation details will be updated following publication.
