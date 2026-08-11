@@ -1,0 +1,57 @@
+cff-version: 1.2.0
+
+message: >-
+  If you use R2DI or the accompanying analysis workflow,
+  please cite this software and the associated manuscript.
+
+title: "R2DI: a representation-independent architecture for predictive ecological transition modelling in microbiomes"
+
+type: software
+
+authors:
+  - family-names: "Aminu"
+    given-names: "Suleiman"
+    orcid: "https://orcid.org/0000-0002-6520-8596"
+
+  - family-names: "Ascandari"
+    given-names: "AbdulAziz"
+    orcid: "https://orcid.org/0009-0005-4320-5609"
+
+  - family-names: "Mokhtar"
+    given-names: "Morad M."
+    orcid: "https://orcid.org/0000-0002-9540-0458"
+
+  - family-names: "Benhida"
+    given-names: "Rachid"
+    orcid: "https://orcid.org/0000-0003-3419-5697"
+
+  - family-names: "Daoud"
+    given-names: "Rachid"
+    orcid: "https://orcid.org/0000-0003-0212-988X"
+
+version: 1.0.0
+
+repository-code: "https://github.com/SuleimanAminu/R2DI"
+
+license: MIT
+
+keywords:
+  - microbiome
+  - metagenomics
+  - predictive ecology
+  - ecological transitions
+  - machine learning
+  - biosurveillance
+  - antimicrobial resistance
+  - virulence
+  - R2DI
+
+abstract: >-
+  R2DI (Resolution-Responsiveness-Deployability-Intelligence) is a
+  representation-independent computational architecture for modelling
+  ecological transitions in microbiomes. This repository provides the
+  analysis workflow used to evaluate R2DI across genome-resolved
+  taxonomic and ARG-VF functional representations, including controlled
+  donor-recipient perturbation, probabilistic state inference,
+  uncertainty quantification, transition thresholds, canonical
+  archetypes and directional asymmetry.
