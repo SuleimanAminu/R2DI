@@ -38,10 +38,10 @@ import pandas as pd
 import numpy as np
 
 # Load species matrix
-feature = pd.read_csv("TPM_clr_batch_corrected_v1.csv", index_col=0)
+feature = pd.read_csv("data/TPM_clr_batch_corrected_v1.csv", index_col=0)
 
 # Load metadata
-meta = pd.read_csv("Merged_metadata.csv")
+meta = pd.read_csv("data/Merged_metadata.csv")
 
 # -----------------------------------------------------------
 # Align samples
@@ -793,7 +793,7 @@ from scipy.interpolate import make_interp_spline
 sns.set_theme(style="white")
 
 # -----------------------------------------------------------
-# Publication colour palette
+#  colour palette
 # -----------------------------------------------------------
 
 country_colors = {
@@ -2260,7 +2260,7 @@ plt.show()
 """Metrices"""
 
 # ===========================================================
-# BLOCK XX — ECOLOGICAL TRANSITION POINT (ETP)
+# ECOLOGICAL TRANSITION POINT (ETP)
 # ===========================================================
 
 import numpy as np
@@ -3093,7 +3093,7 @@ dominance_margin.to_csv(
 # ===========================================================
 
 mechanism = pd.read_csv(
-    "Mechanism_CLR_batch_corrected_v1.tsv"
+    "data/Mechanism_CLR_batch_corrected_v1.tsv"
 )
 
 # Sample IDs become the index
