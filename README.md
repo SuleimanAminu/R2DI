@@ -15,7 +15,7 @@ Repository accompanying the manuscript submitted to **Bioinformatics**.
 **Title:** R²DI: a representation-independent architecture for predictive ecological transition modelling in microbiomes
 
 **Journal:** Bioinformatics  
-**Status:** Manuscript under review  
+**Status:** Manuscript Accepted (doi: https://doi.org/10.1093/bioinformatics/btag882)
 
 
 ---
@@ -69,9 +69,9 @@ The analyses use genome-resolved metagenomic representations derived from the pr
 Raw sequencing data are not redistributed through this repository. The original metagenomic datasets are publicly available through their respective repositories, as described in the associated manuscript and previous GRUMB publications.
 
 ## Citation
-> Aminu S, et al. **R²DI: a representation-independent architecture for predictive ecological transition modelling in microbiomes.** *Bioinformatics*. [Year]. [DOI]
+> Aminu S, et al. **R²DI: a representation-independent architecture for predictive ecological transition modelling in microbiomes.** *Bioinformatics*. [2026]. [doi: 10.1093/bioinformatics/btag882]
 
-Citation details will be updated following publication.
+
 
 ## Software archive
 
